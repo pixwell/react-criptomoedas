@@ -6,12 +6,12 @@ O projeto foi desenvolvido como parte da **Formação em Desenvolvimento Web Ful
 
 ## Tecnologias
 
-- **React 19** — construção da interface e desenvolvimento baseado em componentes.
-- **TypeScript** — tipagem estática e maior segurança no desenvolvimento.
-- **React Router** — gerenciamento de rotas e navegação entre páginas.
-- **Tailwind CSS** — estilização e construção de interface responsiva.
-- **Vite** — ambiente de desenvolvimento e build.
-- **CoinCap API** — integração e consumo de dados externos.
+- **React 19** - construção da interface e desenvolvimento baseado em componentes.
+- **TypeScript** - tipagem estática e maior segurança no desenvolvimento.
+- **React Router** - gerenciamento de rotas e navegação entre páginas.
+- **Tailwind CSS** - estilização e construção de interface responsiva.
+- **Vite** - ambiente de desenvolvimento e build.
+- **CoinCap API** - integração e consumo de dados externos.
 
 ## Competências técnicas demonstradas
 
