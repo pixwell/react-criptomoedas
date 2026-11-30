@@ -8,7 +8,7 @@ O projeto foi desenvolvido como parte da **Formação em Desenvolvimento Web Ful
 
 Consolidar conhecimentos de React e TypeScript por meio de uma aplicação prática, explorando integração com serviços externos, gerenciamento de estados, navegação, tipagem de dados e organização de código.
 
-## Demonstração
+## Demo
 
 Acesse a aplicação publicada: https://react-criptomoedas.vercel.app/
 
