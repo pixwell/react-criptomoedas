@@ -4,6 +4,14 @@ Aplicação web desenvolvida com **React, TypeScript e Vite** para consulta de i
 
 O projeto foi desenvolvido como parte da **Formação em Desenvolvimento Web Fullstack**, com foco na aplicação prática de conceitos de desenvolvimento frontend, integração com APIs externas e organização de código.
 
+## Objetivo do projeto
+
+Consolidar conhecimentos de React e TypeScript por meio de uma aplicação prática, explorando integração com serviços externos, gerenciamento de estados, navegação, tipagem de dados e organização de código.
+
+## Demonstração
+
+Acesse a aplicação publicada: https://react-criptomoedas.vercel.app/
+
 ## Tecnologias
 
 - **React 19** - construção da interface e desenvolvimento baseado em componentes.
@@ -98,11 +106,3 @@ npm run dev
 | `npm run build` | Verifica os tipos TypeScript e gera a versão de produção. |
 | `npm run preview` | Executa uma prévia da versão de produção. |
 | `npm run lint` | Executa a análise estática do código com ESLint. |
-
-## Objetivo do projeto
-
-Consolidar conhecimentos de React e TypeScript por meio de uma aplicação prática, explorando integração com serviços externos, gerenciamento de estados, navegação, tipagem de dados e organização de código.
-
-## Demonstração
-
-Acesse a aplicação publicada: https://react-criptomoedas.vercel.app/
