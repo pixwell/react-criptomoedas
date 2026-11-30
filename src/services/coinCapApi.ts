@@ -14,9 +14,17 @@ function getApiUrl({endpoint = 'assets', search, limit, offset}:GetApiUrlParams 
   const urlArgs:string[] = [];
 
   //Tem valor? Se sim, entra no array
-  search !== undefined && urlArgs.push(`search=${encodeURIComponent(search)}`)
-  limit !== undefined && urlArgs.push(`limit=${limit}`)
-  offset !== undefined && urlArgs.push(`offset=${offset}`)
+  if (search !== undefined) {
+    urlArgs.push(`search=${encodeURIComponent(search)}`);
+  }
+
+  if (limit !== undefined) {
+    urlArgs.push(`limit=${limit}`);
+  }
+
+  if (offset !== undefined) {
+    urlArgs.push(`offset=${offset}`);
+  }
 
   //Adiciona a api key
   urlArgs.push(`apiKey=${import.meta.env.VITE_COINCAP_API_KEY}`)
